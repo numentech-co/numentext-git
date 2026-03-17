@@ -1,0 +1,15 @@
+{
+  "name": "git",
+  "version": "0.1.0",
+  "description": "Git integration for NumenText: diff markers, diff view, merge tool",
+  "min_version": "1.0.0",
+  "commands": [
+    {"id": "git.diff", "title": "Git Diff"},
+    {"id": "git.merge", "title": "Merge View"},
+    {"id": "git.blame", "title": "Git Blame"}
+  ],
+  "menus": [
+    {"menu": "View", "label": "Git Diff", "command": "git.diff"},
+    {"menu": "View", "label": "Merge View", "command": "git.merge"}
+  ]
+}
